@@ -130,7 +130,13 @@ Um herauszufinden, in welchem Verzeichnis Sie sich gerade befinden:
 pwd
 ```
 
+<img width="356" height="209" alt="grafik" src="https://github.com/user-attachments/assets/702670f4-c0a1-4969-bb3e-a6d6eb38532e" />
+
+
+
 > `pwd` steht für *print working directory* – funktioniert auf Mac und Windows identisch.
+
+
 
 Um das Verzeichnis zu wechseln:
 
@@ -138,7 +144,9 @@ Um das Verzeichnis zu wechseln:
 cd Dokumente
 ```
 
-Um eine Ebene nach oben zu wechseln:
+> Das Verzeichnis `Dokumente` kann je nach Installation anders heissen. Lassn Sie sich über den Befehl `ls` anzeigen, welche Verzeichnisse vom Desktop aus verfügbar sind. 
+
+Um eine Ebene nach oben zu wechseln gibt man statt des Namens des Verzeichnisses `..`ein :
 
 ```
 cd ..
@@ -183,6 +191,30 @@ Jetzt sind Sie dran. Arbeiten Sie die folgenden Schritte der Reihe nach ab – n
 > - **Vorherige Befehle wiederholen:** Die Pfeiltaste `↑` ruft den letzten Befehl wieder auf; mit `Strg+R` können Sie Ihren Befehlsverlauf durchsuchen. Beides funktioniert auch in PowerShell.
 > - **Wildcards:** Das Sternchen `*` steht für beliebig viele Zeichen, z. B. löscht `rm *.txt` alle `.txt`-Dateien im aktuellen Verzeichnis. Funktioniert auf Mac und in PowerShell identisch. Vorsicht: Es gibt keinen Papierkorb, aus dem gelöschte Dateien wiederhergestellt werden können.
 > - **Absolute vs. relative Pfade:** Ein absoluter Pfad beginnt beim Stammverzeichnis (Mac: `/Users/...`, Windows: `C:\...`) und funktioniert von überall aus. Ein relativer Pfad (z. B. `backup/notizen_kopie.txt`) bezieht sich auf das aktuelle Verzeichnis.
+
+---
+
+## Hausaufgabe: Selbst recherchieren
+
+Bisher haben Sie nur Befehle benutzt, die wir Ihnen direkt gegeben haben. Jetzt drehen wir den Spiess um: Sie bekommen eine Aufgabe – finden Sie selbst heraus, mit welchem Befehl sie sich lösen lässt. Nutzen Sie dafür die Quellen weiter unten.
+
+> Tipp: Fast jeder Befehl kennt eine eingebaute Hilfe. Bevor Sie einen unbekannten Befehl ausführen, lohnt sich ein Blick in die Kurzbeschreibung:
+> 
+> - **Mac:** `man cp` (Anzeige mit `q` beenden)
+> - **Windows:** `Get-Help Copy-Item`
+> 
+> So finden Sie auch später schnell heraus, was ein Befehl macht, ohne ihn erst auszuprobieren.
+
+| #   | Aufgabe                                                                                     | Ihr Befehl (Mac) | Ihr Befehl (Windows) |
+| --- | ------------------------------------------------------------------------------------------- | ---------------- | -------------------- |
+| 1   | Benennen Sie `notizen.txt` in `notizen_alt.txt` um.                                         |                  |                      |
+| 2   | Finden Sie heraus, wie gross `notizen_alt.txt` ist (in Bytes/KB).                           |                  |                      |
+| 3   | Leeren Sie den Bildschirm, damit Sie wieder von oben anfangen können.                       |                  |                      |
+| 4   | Lassen Sie sich die letzten 5 Befehle anzeigen, die Sie in dieser Sitzung eingetippt haben. |                  |                      |
+
+Tragen Sie zu jeder Aufgabe den Befehl ein, den Sie gefunden haben, und probieren Sie ihn aus. Wenn er nicht auf Anhieb funktioniert: Das ist normal – lesen Sie die Fehlermeldung, sie gibt oft schon einen Hinweis.
+
+> **Zusatzfrage zum Nachdenken:** Bei Aufgabe 1 werden Sie feststellen, dass Mac und Windows hier denselben Befehlsnamen verwenden können. Woran, glauben Sie, liegt das?
 
 ---
 
