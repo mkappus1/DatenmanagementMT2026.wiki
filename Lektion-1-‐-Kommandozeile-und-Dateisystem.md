@@ -34,13 +34,20 @@ Weiterführende Hilfe (Apple-Webseite):
 Auch **PowerShell** ist bereits in Windows enthalten – anders als WSL brauchen Sie also **keine zusätzliche Installation**.
 
 - Klicken Sie auf das **Startmenü** und tippen Sie `PowerShell`.
+<img width="271" height="57" alt="grafik" src="https://github.com/user-attachments/assets/480b9450-cd42-4f2d-91ea-cffd802c37bf" />
+
 - Öffnen Sie die App **Windows PowerShell**.
+<img width="390" height="180" alt="grafik" src="https://github.com/user-attachments/assets/3b029bc2-095e-4589-8a5e-6584c8caf19e" />
+
 
 Sie erkennen ein erfolgreich geöffnetes Fenster an einem Prompt, der ungefähr so aussieht:
 
 ```
 PS C:\Users\IhrName>
 ```
+
+<img width="593" height="350" alt="grafik" src="https://github.com/user-attachments/assets/f597c585-1d6c-49b6-858d-0cd2ac401c98" />
+
 
 > Alle Befehle in diesem Kurs funktionieren in der PowerShell entweder identisch oder mit einer kleinen, jeweils angegebenen Abweichung zum Mac-Terminal.
 
@@ -51,6 +58,9 @@ PS C:\Users\IhrName>
 Probieren Sie die folgenden Befehle direkt aus, um ein Gefühl für die Kommandozeile zu bekommen.
 
 Damit wir nicht gleich Ihr Home-Verzeichnis mit Testdateien ""vollmüllen"", wechseln wir zuerst an einen Ort, an dem wir die Dateien später leicht wiederfinden – zum Beispiel auf den Desktop: `cd Desktop`
+
+
+<img width="539" height="253" alt="grafik" src="https://github.com/user-attachments/assets/2b50f1e8-32cc-4c95-a6bb-c5bea53483b0" />
 
 > Was `cd` genau macht und wie Sie sich damit im Dateisystem bewegen, erklären wir gleich im Detail. Für den Moment reicht: Dieser Befehl bringt Sie an einen bestimmten Ort in Ihrem Dateisystem.
 
@@ -68,6 +78,9 @@ touch test.txt
 New-Item test.txt
 ```
 
+<img width="509" height="187" alt="grafik" src="https://github.com/user-attachments/assets/36ca8aa8-90f2-4d8f-a094-c4bd1e256ad5" />
+
+
 Lassen Sie sich den Inhalt des Verzeichnisses mit `ls` anzeigen (funktioniert auf Mac und Windows identisch) – die Datei `test.txt` erscheint im aktuellen Verzeichnis.
 
 **Text in die Datei schreiben**
@@ -75,6 +88,9 @@ Lassen Sie sich den Inhalt des Verzeichnisses mit `ls` anzeigen (funktioniert au
 ```
 echo "Hallo Welt!" > test.txt
 ```
+
+<img width="679" height="121" alt="grafik" src="https://github.com/user-attachments/assets/8c34a9d5-04b4-48df-86dc-fe55bc0a23cd" />
+
 
 > Der Befehl `echo` gibt Text aus – hier wird er verwendet, um Text in eine Datei zu schreiben. Existiert die Datei bereits, wird ihr Inhalt überschrieben; existiert sie noch nicht, wird sie neu erstellt. Dieser Befehl funktioniert auf Mac und Windows identisch.
 
@@ -84,12 +100,21 @@ echo "Hallo Welt!" > test.txt
 cat test.txt
 ```
 
+
+<img width="455" height="148" alt="grafik" src="https://github.com/user-attachments/assets/5e09aa78-bfa6-4e91-9ec3-a1220f3d338e" />
+
+
 **Eine weitere Zeile anhängen (ohne zu überschreiben)**
 
 ```
 echo "Noch eine Zeile." >> test.txt
 cat test.txt
 ```
+
+
+
+<img width="455" height="117" alt="grafik" src="https://github.com/user-attachments/assets/9ec5a277-951a-4a13-9983-50250e379390" />
+
 
 Jetzt sehen Sie beide Zeilen in der Datei.
 
@@ -161,4 +186,4 @@ Jetzt sind Sie dran. Arbeiten Sie die folgenden Schritte der Reihe nach ab – n
 
 ---
 
-*Nächste Lektion: [Lektion 2: Kommandozeile und TMX]*
+*Nächste Lektion: [Lektion 2: Kommandozeile und TMX](https://github.com/mkappus1/DatenmanagementMT2026/wiki/Lektion-2-%E2%80%90-Kommandozeile-und-TMX)*
