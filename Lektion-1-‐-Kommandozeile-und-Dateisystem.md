@@ -205,12 +205,17 @@ Bisher haben Sie nur Befehle benutzt, die wir Ihnen direkt gegeben haben. Jetzt 
 > 
 > So finden Sie auch später schnell heraus, was ein Befehl macht, ohne ihn erst auszuprobieren.
 
+Erstellen Sie zunächst eine Datei mit dem Namen `notizen.txt` mit ca. 10 Zeilen Text (in einem geeigneten Editor in der grafischenn Benutzeroberfläche.
+Wechseln Sie nun in die Kommandozeile 
+
 | #   | Aufgabe                                                                                     | Ihr Befehl (Mac) | Ihr Befehl (Windows) |
 | --- | ------------------------------------------------------------------------------------------- | ---------------- | -------------------- |
 | 1   | Benennen Sie `notizen.txt` in `notizen_alt.txt` um.                                         |                  |                      |
 | 2   | Finden Sie heraus, wie gross `notizen_alt.txt` ist (in Bytes/KB).                           |                  |                      |
 | 3   | Leeren Sie den Bildschirm, damit Sie wieder von oben anfangen können.                       |                  |                      |
 | 4   | Lassen Sie sich die letzten 5 Befehle anzeigen, die Sie in dieser Sitzung eingetippt haben. |                  |                      |
+| 5   | Zeigen Sie nur die ersten 3 Zeilen von notizen_alt.txt an.                                  |                  |                      |
+| 4   | Finden Sie heraus, wann notizen_alt.txt zuletzt geändert wurde.                             |                  |                      |
 
 Tragen Sie zu jeder Aufgabe den Befehl ein, den Sie gefunden haben, und probieren Sie ihn aus. Wenn er nicht auf Anhieb funktioniert: Das ist normal – lesen Sie die Fehlermeldung, sie gibt oft schon einen Hinweis.
 
