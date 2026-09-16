@@ -95,6 +95,76 @@ Jetzt können Sie sinnvoll auswerten:
 
 **Für das Abgabedokument:** Notieren Sie zu jeder Teilaufgabe kurz den verwendeten Befehl und das Ergebnis (Anzahl Treffer bzw. relevante Beobachtung).
 
+
+# Übung: "Terminologie-Check am TMX"
+
+*Lektion 2.4 – überarbeitete Version, weniger technisch, mit Praxisbezug zur Übersetzungsarbeit*
+
+## Szenario
+
+Eine Kollegin schickt Ihnen ein Translation Memory (`kursbeispiel.tmx`) aus einem laufenden Projekt. Bevor Sie es in Ihr CAT-Tool importieren oder an jemand anderen weitergeben, wollen Sie es kurz prüfen: Wie gross ist es? Ist die Terminologie einheitlich übersetzt? Gibt es leere oder fehlerhafte Segmente?
+
+Genau das machen professionelle Übersetzer:innen regelmässig – und genau dafür ist die Kommandozeile ideal.
+
+---
+
+## Schritte 1–5: Erste Bestandsaufnahme
+
+**1. In das Verzeichnis mit der TMX-Datei wechseln**
+`cd` zum entsprechenden Ordner
+
+**2. Kurz reinschauen: Wie ist die Datei aufgebaut?**
+`cat kursbeispiel.tmx` – Sie sehen die `<tu>`- und `<tuv>`-Struktur aus 2.1 wieder.
+
+**3. Wie viele Übersetzungseinheiten enthält das TM überhaupt?**
+Frage an sich selbst stellen, bevor Sie den Befehl tippen: Wie würden Sie das ohne Terminal herausfinden? (Antwort: mühsam von Hand zählen oder scrollen.)
+Dann: `grep -c "<tu>" kursbeispiel.tmx`
+
+**4. Gibt es leere Segmente in der Datei?**
+Ein leeres Segment wäre ein Qualitätsproblem – bevor Sie das TM weitergeben, wollen Sie das wissen.
+`grep -c "^$" kursbeispiel.tmx`
+
+**5. Kurz festhalten:** Notieren Sie sich die beiden Zahlen aus Schritt 3 und 4 – die brauchen Sie später für die Diskussion.
+
+---
+
+## Schritte 6–9: Der Terminologie-Check
+
+**6. Einen Fachbegriff im TM suchen**
+Stellen Sie sich vor, Sie möchten wissen, wie der Begriff **"Cloud"** in diesem TM ins Deutsche übersetzt wurde – einheitlich als *"Cloud"* übernommen oder als *"Wolke"* eingedeutscht?
+`grep "Cloud" kursbeispiel.tmx`
+
+**7. Ergebnis anschauen und diskutieren**
+Wie viele Treffer gibt es? Tauchen unterschiedliche Übersetzungen auf? Was würden Sie einer Kollegin empfehlen, wenn Sie für dieses Projekt konsistent bleiben müsste?
+
+**8. Zeitprobe (gemeinsam im Kurs)**
+Schätzen Sie: Wie lange würden Sie brauchen, um denselben Begriff von Hand in einer TMX-Datei mit 5'000 Segmenten zu finden – wenn Sie pro Segment ca. 10 Sekunden lesen? *(Rechnung: über 13 Stunden.)* Und wie lange hat `grep` gebraucht?
+
+**9. Die Fundstellen für die Kollegin sichern**
+Sie wollen das Ergebnis nicht nur sehen, sondern auch weitergeben können.
+`grep "Cloud" kursbeispiel.tmx > cloud-treffer.txt`
+
+---
+
+## Abschlussdiskussion (Plenum)
+
+- Woran hätten Sie eine uneinheitliche Terminologie erkannt, wenn Sie die Datei nur in Mark Text/einem Editor geöffnet hätten?
+- Für welche anderen Begriffe aus eurem eigenen Fachgebiet wäre so ein Konsistenz-Check sinnvoll?
+- Was macht die Kommandozeile hier schneller als eine grafische Anwendung – Geschwindigkeit, Wiederholbarkeit, oder beides?
+
+---
+
+## Referenz: Befehle nach Plattform
+
+| Aufgabe                    | Mac/Unix                               | Windows (PowerShell)                                                   |
+| -------------------------- | -------------------------------------- | ---------------------------------------------------------------------- |
+| Einheiten zählen           | `grep -c "<tu>" datei.tmx`             | `(Select-String "<tu>" datei.tmx).Count` oder `rg -c "<tu>" datei.tmx` |
+| Leere Segmente finden      | `grep -c "^$" datei.tmx`               | `(Select-String "^$" datei.tmx).Count` oder `rg -c "^$" datei.tmx`     |
+| Begriff suchen             | `grep "Cloud" datei.tmx`               | `Select-String "Cloud" datei.tmx` oder `rg "Cloud" datei.tmx`          |
+| Treffer in Datei speichern | `grep "Cloud" datei.tmx > treffer.txt` | `Select-String "Cloud" datei.tmx \| Out-File treffer.txt`              |
+
+*Empfehlung wie gehabt: ripgrep (`rg`) unter Windows installieren, dann bleibt die Syntax fast identisch zu Mac/Unix.*
+
 ---
 
 Im nächsten Abschnitt lernen Sie mit [OPUS Corpora](2-3-OPUS-Corpora) eine wichtige Quelle für grössere mehrsprachige Korpora kennen – und wenden die hier gelernten Befehle darauf an.
