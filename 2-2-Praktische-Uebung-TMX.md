@@ -14,9 +14,10 @@ Legen Sie zuerst ein neues Übungsverzeichnis an und wechseln Sie hinein. Laden 
 
 Dateien:
 
-- `https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/Lektion2/tmx_gross.tmx`
-- `https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/Lektion2/tmx_klein.tmx`
-- `https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/Lektion2/tmx_klein2.tmx`
+- `https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_gross.tmx`
+- `https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_klein.tmx`
+- `https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_klein2.tmx`
+
 
 > **Abgabedokument:** Erstellen Sie ein neues Dokument, in dem Sie während der Übung Ihre Beobachtungen, Antworten und ggf. Screenshots sammeln. Dieses Dokument geben Sie am Ende auf Moodle ab.
 
@@ -60,6 +61,25 @@ wc -w tmx_gross.tmx     # Wörter zählen
 
 ### `grep` – Inhalte durchsuchen
 
+----
+#### Exkurs für Windows Nutzer:innen -- ripgrep (rg) installieren
+
+`grep` gibt es unter Windows nicht nativ. Wir nutzen deshalb **ripgrep** (`rg`) – ein Tool mit fast identischer Syntax zu `grep`.
+
+1. **PowerShell öffnen** (reicht als normale:r Benutzer:in, kein Administrator nötig).
+2. **Installieren:**
+`winget install BurntSushi.ripgrep.MSVC`
+3. **PowerShell neu starten**, falls `rg` danach nicht sofort erkannt wird (neues Fenster öffnen).
+4. **Installation prüfen:**
+`rg --version`  
+5. Erscheint eine Versionsnummer (z. B. `ripgrep 15.2.0`), ist alles bereit.
+
+> **Falls `winget` nicht verfügbar ist** (z. B. auf älteren Windows-Versionen oder verwalteten Hochschul-Geräten): Binärdatei von [github.com/BurntSushi/ripgrep/releases](https://github.com/BurntSushi/ripgrep/releases) herunterladen (`x86_64-pc-windows-msvc.zip`), entpacken und den Ordner mit `rg.exe` zum PATH hinzufügen – oder die Kursleitung fragen.
+
+Ab jetzt funktioniert `rg` genauso wie `grep` in den folgenden Beispielen.
+
+----
+
 `grep` durchsucht eine Datei zeilenweise nach einem Suchbegriff:
 
 `grep "<tu>" tmx_gross.tmx`
@@ -79,10 +99,6 @@ Wichtige Optionen:
 sed 's|</tu>|</tu>\n|g' tmx_gross.tmx > tmx_zeilenweise.tmx
 ```
 
-> Alternativ direkt herunterladen: `https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_zeilenweise.tmx`
-> 
-> **Windows:** `(Get-Content tmx_gross.tmx) -replace '</tu>','</tu>`n' | Set-Content tmx_zeilenweise.tmx`
-
 Jetzt können Sie sinnvoll auswerten:
 
 1. **Übersetzungseinheiten zählen:** `grep -c "<tu>" tmx_zeilenweise.tmx`
@@ -98,11 +114,11 @@ Jetzt können Sie sinnvoll auswerten:
 
 # Übung: "Terminologie-Check am TMX"
 
-*Lektion 2.4 – überarbeitete Version, weniger technisch, mit Praxisbezug zur Übersetzungsarbeit*
-
 ## Szenario
 
 Eine Kollegin schickt Ihnen ein Translation Memory (`kursbeispiel.tmx`) aus einem laufenden Projekt. Bevor Sie es in Ihr CAT-Tool importieren oder an jemand anderen weitergeben, wollen Sie es kurz prüfen: Wie gross ist es? Ist die Terminologie einheitlich übersetzt? Gibt es leere oder fehlerhafte Segmente?
+
+> https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/kursbeispiel.tmx
 
 Genau das machen professionelle Übersetzer:innen regelmässig – und genau dafür ist die Kommandozeile ideal.
 
