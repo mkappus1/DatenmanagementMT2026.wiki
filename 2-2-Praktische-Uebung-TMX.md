@@ -2,13 +2,31 @@
 
 In dieser Übung lernen Sie anhand von echten TMX-Daten, wie Sie Translation-Memory-Dateien mit einfachen Kommandozeilenbefehlen anzeigen, durchsuchen und auswerten können. Das ist gerade bei grossen TM- oder Korpusdateien deutlich schneller als ein GUI-Editor.
 
+
+
 ### Vorbereitung: Dateien herunterladen
 
-Legen Sie zuerst ein neues Übungsverzeichnis an und wechseln Sie hinein. Laden Sie dann die drei Übungsdateien `tmx_klein.tmx`, `tmx_klein2.tmx` und `tmx_gross.tmx` herunter:
+Legen Sie zuerst ein neues Übungsverzeichnis an und wechseln Sie hinein. Laden Sie dann die drei Übungsdateien  `tmx_klein.tmx`, `tmx_klein2.tmx` und `tmx_gross.tmx`herunter 
 
-| Mac (Terminal) | Windows (PowerShell)              |
-| -------------- | --------------------------------- |
-| `wget <URL>`   | `curl.exe <URL> -o dateiname.tmx` |
+– **Mac** speichert automatisch unter dem Namen aus der URL
+-  **Windows** braucht pro Datei ein eigenes `-o`:
+
+**Mac (Terminal)**
+```
+wget https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_gross.tmx
+wget https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_klein.tmx
+wget https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_klein2.tmx
+```
+
+**Windows (PowerShell)**
+```powershell
+curl.exe https://raw.githubusercontent.com/.../tmx_klein.tmx -o tmx_klein.tmx
+curl.exe https://raw.githubusercontent.com/.../tmx_klein2.tmx -o tmx_klein2.tmx
+curl.exe https://raw.githubusercontent.com/.../tmx_gross.tmx -o tmx_gross.tmx
+```
+> **Warum drei separate `-o`-Angaben?** `curl.exe` speichert den heruntergeladenen Inhalt – anders als `wget` – nicht automatisch unter dem Namen aus der URL. Ohne `-o dateiname.tmx` gibt `curl.exe` den Inhalt nur im Terminal aus, statt ihn zu speichern. Deshalb braucht jede der drei Zeilen einen eigenen, passenden Dateinamen. (-o steht für `output`)
+
+>:warning: Und: **unbedingt** `curl.exe` (mit `.exe`) schreiben – sonst greift PowerShells eigener `curl`-Alias auf `Invoke-WebRequest` zu, das ebenfalls nichts automatisch speichert (siehe Anhang B).
 
 > Falls `wget` auf dem Mac nicht installiert ist: `curl <URL> -o dateiname.tmx` funktioniert genauso. Eine ausführlichere Anleitung finden Sie im [Anhang: Terminal- & PowerShell-Befehle](Anhang-B-Terminal-PowerShell-Befehle).
 
@@ -27,8 +45,10 @@ Dateien:
 
 1. `cat tmx_klein.tmx` – Inhalt der kleinen Datei anzeigen
 2. `cat tmx_gross.tmx` – Inhalt der grossen Datei anzeigen. **Beobachtung:** Was fällt Ihnen auf, wenn die Datei sehr lang ist?
-3. `cat tmx_klein.tmx tmx_klein2.tmx` – beide Dateien nacheinander anzeigen
-4. `cat tmx_klein.tmx tmx_klein2.tmx > tmx_neu.tmx` – Ausgabe statt am Bildschirm in eine neue Datei schreiben (`>` überschreibt, `>>` hängt an)
+3a. `cat tmx_klein.tmx tmx_klein2.tmx` – beide Dateien nacheinander anzeigen (MAC)
+3b. `cat tmx_klein.tmx*,* tmx_klein2.tmx` – beide Dateien nacheinander anzeigen (Windows)
+4a. `cat tmx_klein.tmx tmx_klein2.tmx > tmx_neu.tmx` – Ausgabe statt am Bildschirm in eine neue Datei schreiben (`>` überschreibt, `>>` hängt an)
+4b. `cat tmx_klein.tmx*,* tmx_klein2.tmx > tmx_neu.tmx` – Ausgabe statt am Bildschirm in eine neue Datei schreiben (`>` überschreibt, `>>` hängt an)
 5. `ls` – Verzeichnisinhalt prüfen: Ist `tmx_neu.tmx` entstanden?
 6. `cat tmx_neu.tmx` – Ergebnis kontrollieren
 
