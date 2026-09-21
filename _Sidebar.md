@@ -8,6 +8,6 @@
 - [2.3 OPUS Corpora](2-3-OPUS-Corpora)
 - [2.4 Übung OPUS Corpora](2-4-Uebung-Opus)
 - [Anhang A: TMX Tool Übersicht](Anhang-A-TMX-Tools)
-- [Anhang B: Termknal & PowerShell Befehle](Anhang-B-Terminal‐PowerShell‐Befehle)
+- [Anhang B: Terminal & PowerShell Befehle](Anhang-B-Terminal‐PowerShell‐Befehle)
 
 **[Lektion 3: Reguläre Ausdrücke](Lektion3-Regex)**
