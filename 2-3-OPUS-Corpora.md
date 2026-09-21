@@ -27,4 +27,4 @@ Das Korpus steht im **Moses-Format** und im **TMX-Format** zur Verfügung – la
 
 ---
 
-Im nächsten Abschnitt wenden wir die in dieser Lektion gelernten Befehle direkt auf ein solches Korpus an: [2.4 Mehrsprachige Korpusdateien (vor-)verarbeiten](2-4-Mehrsprachige-Korpusdateien-vorverarbeiten).
+Im nächsten Abschnitt wenden wir die in dieser Lektion gelernten Befehle direkt auf ein solches Korpus an: [2.4 Ein kleines Korpus herunterladen und bereinigen](2-4-Uebung-Opus).
