@@ -20,9 +20,9 @@ wget https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads
 
 **Windows (PowerShell)**
 ```powershell
-curl.exe https://raw.githubusercontent.com/.../tmx_klein.tmx -o tmx_klein.tmx
-curl.exe https://raw.githubusercontent.com/.../tmx_klein2.tmx -o tmx_klein2.tmx
-curl.exe https://raw.githubusercontent.com/.../tmx_gross.tmx -o tmx_gross.tmx
+curl.exe https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_gross.tmx -o tmx_klein.tmx
+curl.exe https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_klein2.tmx -o tmx_klein2.tmx
+curl.exe https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_gross.tmx -o tmx_gross.tmx
 ```
 > **Warum drei separate `-o`-Angaben?** `curl.exe` speichert den heruntergeladenen Inhalt – anders als `wget` – nicht automatisch unter dem Namen aus der URL. Ohne `-o dateiname.tmx` gibt `curl.exe` den Inhalt nur im Terminal aus, statt ihn zu speichern. Deshalb braucht jede der drei Zeilen einen eigenen, passenden Dateinamen. (-o steht für `output`)
 
