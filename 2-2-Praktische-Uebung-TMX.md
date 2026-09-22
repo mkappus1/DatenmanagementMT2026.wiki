@@ -20,7 +20,7 @@ wget https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads
 
 **Windows (PowerShell)**
 ```powershell
-curl.exe https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_gross.tmx -o tmx_klein.tmx
+curl.exe https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_klein.tmx -o tmx_klein.tmx
 curl.exe https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_klein2.tmx -o tmx_klein2.tmx
 curl.exe https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/02-Lektion2/tmx_gross.tmx -o tmx_gross.tmx
 ```
