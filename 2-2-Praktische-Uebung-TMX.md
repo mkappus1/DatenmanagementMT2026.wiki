@@ -47,7 +47,7 @@ Dateien:
 2. `cat tmx_gross.tmx` – Inhalt der grossen Datei anzeigen. **Beobachtung:** Was fällt Ihnen auf, wenn die Datei sehr lang ist?
 3a. `cat tmx_klein.tmx tmx_klein2.tmx` – beide Dateien nacheinander anzeigen (MAC)
 3b. `cat tmx_klein.tmx, tmx_klein2.tmx` – beide Dateien nacheinander anzeigen (Windows)
-4a. `cat tmx_klein.tmx, tmx_klein2.tmx > tmx_neu.tmx` – Ausgabe statt am Bildschirm in eine neue Datei schreiben (`>` überschreibt, `>>` hängt an)
+4a. `cat tmx_klein.tmx tmx_klein2.tmx > tmx_neu.tmx` – Ausgabe statt am Bildschirm in eine neue Datei schreiben (`>` überschreibt, `>>` hängt an)
 4b. `cat tmx_klein.tmx, tmx_klein2.tmx > tmx_neu.tmx` – Ausgabe statt am Bildschirm in eine neue Datei schreiben (`>` überschreibt, `>>` hängt an)
 5. `ls` – Verzeichnisinhalt prüfen: Ist `tmx_neu.tmx` entstanden?
 6. `cat tmx_neu.tmx` – Ergebnis kontrollieren
