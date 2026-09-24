@@ -12,4 +12,4 @@ Bevor wir Python anfassen, testen wir Muster interaktiv – ganz ohne Terminal u
 Rechts in der Seitenleiste finden Sie zudem eine Kurzreferenz aller Symbole (Quick Reference) – praktisch, wenn Sie ein Symbol aus [3.3](3.3-Die-wichtigsten-Bausteine) nochmals nachschlagen möchten.
 
 ---
-*Zurück: [3.3 Die wichtigsten Bausteine](3.3-Die-wichtigsten-Bausteine) · Weiter: [3.5 Anwendung in Python](3.5-Anwendung-in-Python)*
+*Zurück: [3.3 Die wichtigsten Bausteine](3-3-Die-wichtigsten-Bausteine) · Weiter: [3-5 Anwendung in Python](3.5-Anwendung-in-Python)*
