@@ -108,4 +108,4 @@ Probieren Sie nun die übrigen Muster aus den Aufgaben in 3.4 aus. Erhalten Sie 
 | `python` wird nicht gefunden | Mac: `python3` statt `python` verwenden. Windows: Python neu installieren und dabei «Add python.exe to PATH» aktivieren, oder `py regex_suche.py` versuchen. |
 
 ---
-*Zurück: [3.4 Ausprobieren in regex101](3.4-Ausprobieren-in-regex101) · Weiter: [3.6 Übung: Muster erkennen](3.6-Uebung-Muster-erkennen)*
+*Zurück: [3.4 Ausprobieren in regex101](3.4-Ausprobieren-in-regex101) · Weiter: [3.6 Übung: Muster erkennen](3‐6-Uebung-Muster-erkennen)*
