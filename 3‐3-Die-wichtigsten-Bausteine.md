@@ -100,4 +100,4 @@ Richtig nützlich werden die Bausteine erst in Kombination. Hier sind die Situat
 | `\` | macht aus einem Sonderzeichen ein gewöhnliches Zeichen |
 
 ---
-*Zurück: [3.2 Was ist ein regulärer Ausdruck?](3.2-Was-ist-ein-regulärer-Ausdruck) · Weiter: [3.4 Ausprobieren in regex101](3-4-Ausprobieren-in-regex101)*
+*Zurück: [3.2 Was ist ein regulärer Ausdruck?](3.2-Was-ist-ein-regulärer-Ausdruck) · Weiter: [3.4 Ausprobieren in regex101](3‐4-Ausprobieren-in-regex101)*
