@@ -111,4 +111,4 @@ Beide Muster sind bewusst einfach gehalten und funktionieren nur für `.ch`-Adre
 regex101 kann nicht nur suchen, sondern auch ersetzen. Wählen Sie links unter **Function** die Option **Substitution**. Unter dem Testtext erscheint ein zusätzliches Feld. Geben Sie oben `ß` als Muster und im neuen Feld `ss` als Ersatz ein – im Ergebnis steht nun «Strasse».
 
 ---
-*Zurück: [3.3 Die wichtigsten Bausteine](3.3-Die-wichtigsten-Bausteine) · Weiter: [3.5 Anwendung in Python](3.5-Anwendung-in-Python)*
+*Zurück: [3.3 Die wichtigsten Bausteine](3.3-Die-wichtigsten-Bausteine) · Weiter: [3.5 Anwendung in Python](3‐5-Anwendung-in-Python)*
