@@ -44,4 +44,4 @@ Denken Sie an Ihre letzte Übersetung oder Korrektur: Gab es eine Stelle, an der
 
 ---
 
-*Weiter: [3.2 Was ist ein regulärer Ausdruck?](3.2-Was-ist-ein-regulärer-Ausdruck)*
+*Weiter: [3.2 Was ist ein regulärer Ausdruck?](3‐2-Was-ist-ein-regulaerer-Ausdruck)*
