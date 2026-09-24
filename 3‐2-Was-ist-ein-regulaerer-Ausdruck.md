@@ -49,4 +49,4 @@ Ein und dasselbe Muster lässt sich auf beliebig viele Texte anwenden, ohne dass
 Die einzelnen Bausteine wie `\d`, `\w`, `+` und `*` lernen Sie im nächsten Abschnitt systematisch kennen.
 
 ---
-*Zurück: [3.1 Warum reguläre Ausdrücke?](3.1-Warum-reguläre-Ausdrücke) · Weiter: [3.3 Die wichtigsten Bausteine](https://github.com/mkappus1/DatenmanagementMT2026/wiki/3%E2%80%903-Die-wichtigsten-Bausteine)*
+*Zurück: [3.1 Warum reguläre Ausdrücke?](3.1-Warum-reguläre-Ausdrücke) · Weiter: [3.3 Die wichtigsten Bausteine](3‐3-Die-wichtigsten-Bausteine)*
