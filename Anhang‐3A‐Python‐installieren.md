@@ -48,14 +48,14 @@ Ab Lektion 3 arbeiten wir mit kleinen Python-Skripten. Sie müssen dafür **nich
 
 1. **Microsoft Store öffnen:** Klicken Sie auf das Startmenü, tippen Sie **Microsoft Store** und öffnen Sie die App.
    
-   ![](C:\Users\Martin\Switchdrive\Bilder\MarkText\2026-09-27-12-08-57-image.png)
+   <img width="361" height="221" alt="grafik" src="https://github.com/user-attachments/assets/dce2d6e4-5ab2-4273-bc4e-eeaa91fe971a" />
    
-   ![](C:\Users\Martin\Switchdrive\Bilder\MarkText\2026-09-27-12-09-37-image.png)
+   <img width="625" height="274" alt="grafik" src="https://github.com/user-attachments/assets/4b3d2614-8c1d-4937-b0c0-29959ba59539" />
 
 2. **Python suchen:** Suchen Sie im Store nach **«Python install manager»** (Herausgeber: *Python Software Foundation*) und klicken Sie auf **Installieren** bzw. **Herunterladen**.
 
-![](C:\Users\Martin\Switchdrive\Bilder\MarkText\2026-09-27-12-10-01-image.png)
-![](C:\Users\Martin\Switchdrive\Bilder\MarkText\2026-09-27-12-11-36-image.png)
+<img width="713" height="496" alt="grafik" src="https://github.com/user-attachments/assets/fa3bad57-5ad7-4652-ae43-95fdc95897a6" />
+
 
 5. Klicken Sie gegebenenfalls auf _Öffen_.
 
