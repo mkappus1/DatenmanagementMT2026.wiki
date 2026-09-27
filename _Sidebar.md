@@ -17,3 +17,4 @@
 - [3.4 Ausprobieren in _regex101_](3‐4-Ausprobieren-in-regex101)
 - [3.5 Anwendung in Python](3‐5-Anwendung-in-Python)
 - [3.6 Übung muster erkennen](3‐6-Uebung-Muster-erkennen)
+- [Anhang 3A: Python installieren](Anhang‐3A‐Python‐installieren)
