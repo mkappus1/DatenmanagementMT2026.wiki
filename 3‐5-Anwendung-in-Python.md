@@ -31,7 +31,7 @@ Erstellen Sie in VS Code im Ordner `lektion3` eine neue Datei `segmente.txt` und
 
 ## Schritt 3: Skript anlegen
 
-Erstellen Sie im selben Ordner die Datei `regex_suche.py` und fügen Sie folgenden Code ein:
+Erstellen Sie im selben Ordner mit einem Texteditor die Datei `regex_suche.py` und fügen Sie folgenden Code ein:
 
 ```python
 # regex_suche.py
