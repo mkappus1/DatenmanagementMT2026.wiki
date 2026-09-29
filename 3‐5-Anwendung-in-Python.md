@@ -29,6 +29,8 @@ Skript und Textdatei müssen im selben Ordner liegen. Legen Sie dafür einen eig
 
 Erstellen Sie in VS Code im Ordner `lektion3` eine neue Datei `segmente.txt` und fügen Sie den Übungstext aus [3.4](https://github.com/mkappus1/DatenmanagementMT2026/wiki/3%E2%80%904-Ausprobieren-in-regex101#%C3%BCbung) ein. So können Sie die Ergebnisse des Skripts direkt mit regex101 vergleichen.
 
+> Alternativ können Sie die Datei auch [von Github herunterladen](https://raw.githubusercontent.com/mkappus1/DatenmanagementMT2026/refs/heads/main/03%20Lektion%203/segmente.txt)
+
 
 ## Schritt 3: Skript anlegen
 
