@@ -34,6 +34,8 @@ Erstellen Sie in VS Code im Ordner `lektion3` eine neue Datei `segmente.txt` und
 
 Erstellen Sie im selben Ordner mit einem Texteditor (im Windows Explorer oder Finder) die Datei `regex_suche.py` und fügen Sie folgenden Code ein:
 
+> Alternativ können Sie das Skript auch [von Github herunterladen](https://github.com/mkappus1/DatenmanagementMT2026/blob/main/03%20Lektion%203/regex_suche.py). 
+
 ```python
 # regex_suche.py
 # Passen Sie nur die beiden Werte in diesem Block an:
