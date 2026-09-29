@@ -1,90 +1,87 @@
-# Übung: Ein kleines OPUS-Korpus – herunterladen und bereinigen
-
-(*für Mac Terminal und Windows PowerShell*)
-
-## Szenario
-
-Sie möchten für ein Projekt ein kleines zweisprachiges Korpus als Ausgangsmaterial nutzen. OPUS bietet dafür frei verfügbare Korpora an – aber bevor man damit weiterarbeitet, lohnt sich ein kurzer Blick hinein: Wie viele Sätze sind es wirklich? Und stecken Dubletten drin?
-
-> **Hintergrund:** OPUS weist selbst darauf hin, dass Moses-Downloads (reine Textdateien) alle nicht leeren Einheitenaus dem Alignment (inklusive Dubletten) enthalten, während TMX-Downloads nur eindeutige Einheiten liefern. Für diese Übung nehmen wir bewusst das Moses-Format – da gibt es etwas zu bereinigen.
+Hier die ausführlichere Version, mit expliziter Erklärung, dass ursprünglich ein echter OPUS-Download vorgesehen war:
 
 ---
 
-## Schritte 1–3: Korpus besorgen
+# Übung: Ein kleines Korpus zählen und bereinigen
 
-**1. Korpus herunterladen**
+*(für Mac Terminal und Windows PowerShell)*
 
-Auf [opus.nlpl.eu/corpora](https://opus.nlpl.eu/corpora) das Korpus **"Tatoeba"** suchen, Sprachpaar **Deutsch–Englisch** wählen und im **Moses-Format** (`.txt.zip`) herunterladen. *(Der genaue Downloadlink ändert sich mit neuen Versionen – deshalb über die Suche navigieren statt einen fixen Link zu speichern.)*
+## Szenario
 
+Sie möchten für ein Projekt ein kleines zweisprachiges Korpus als Ausgangsmaterial nutzen. Bevor man mit einem Korpus weiterarbeitet, lohnt sich immer ein kurzer Blick hinein: Wie viele Sätze sind es wirklich? Und stecken Dubletten drin, die man vor der Weiterverarbeitung bereinigen sollte?
 
-> Stand September 2026 findet man die verschiedenen Versionen unter: 
-> - [en-it](https://opus.nlpl.eu/datasets/Tatoeba?pair=en&it) 
-> - [de-en](https://opus.nlpl.eu/datasets/Tatoeba?pair=en&de)
+> **Hintergrund:** Reale Korpora – z. B. von [[OPUS](https://opus.nlpl.eu/corpora)](https://opus.nlpl.eu/corpora) im Moses-Format (reine, zeilenweise ausgerichtete Textdateien) – enthalten oft alle nicht leeren Einheiten aus dem Alignment-Prozess, **inklusive Dubletten**. TMX-Downloads derselben Quelle liefern dagegen meist nur eindeutige Einheiten, weil bei der TMX-Erstellung eine andere Filterlogik angewendet wird. Grund genug, sich beim Moses-Format die Mühe der Dublettensuche zu machen.
 
+> **Ursprünglich war für diese Übung ein echter Download vom OPUS-Korpus "Tatoeba" (Sprachpaar Deutsch–Englisch, Moses-Format) vorgesehen** – Sie hätten die Datei über [[opus.nlpl.eu/corpora](https://opus.nlpl.eu/corpora)](https://opus.nlpl.eu/corpora) selbst heruntergeladen und entpackt. Das bildet den Praxisfall am realistischsten ab: In der Praxis suchen Sie sich Ihr Korpus ja auch selbst zusammen.
+>
+> **Warum wir stattdessen eine vorbereitete Übungsdatei verwenden:** Echte OPUS-Korpora haben schnell mehrere Hunderttausend bis Millionen Zeilen. Das bringt zwei praktische Probleme mit sich:
+> 1. **Verarbeitungsdauer:** Gerade der Dubletten-Befehl mit `Group-Object` unter PowerShell wird bei solchen Dateigrössen spürbar langsam (teils mehrere Minuten Wartezeit für einen einzigen Befehl) – das lenkt vom eigentlichen Lernziel ab.
+> 2. **Download-/Entpack-Zeit:** Grosse ZIP-Dateien herunterzuladen und zu entpacken kostet zusätzlich Zeit, die in einer Unterrichtseinheit oft fehlt.
+>
+> Damit Sie sich in dieser Übung auf die Befehle selbst konzentrieren können statt auf Wartezeiten, nutzen wir eine kleine, eigens vorbereitete Übungsdatei (`uebung.de-it.de`, 500 Zeilen, davon 20 bewusst eingefügte Dubletten). Das Prinzip – Zählen, Dubletten finden, bereinigen – ist exakt dasselbe wie bei einem grossen OPUS-Korpus, nur die Wartezeit fällt weg. Wer möchte, kann die hier gelernten Befehle im Anschluss gerne auf ein echtes OPUS-Korpus anwenden (siehe Abschlussprojekt).
 
->⚠️ Hinweis: Diese Datei hat mehrere Hunderttausend Zeilen. Bitte **nicht** im (graphischen) Editor öffnen und **nicht** im Finder oder Explorer doppelklicken – beides kann das Programm zum Einfrieren bringen. Für den ersten Blick reicht `head` (Mac) bzw. Get-Content -TotalCount 10` (Windows).
+---
 
-**2. Entpacken**
+## Schritte 1–2: Datei bereitstellen und reinschauen
 
-Mac: `unzip tatoeba.txt.zip`
-Windows: `Expand-Archive tatoeba.txt.zip`
+**1. Übungsdatei bereitlegen**
 
-Sie erhalten zwei Dateien, z. B. `Tatoeba.de-en.de` und `Tatoeba.de-en.en`.
+Speichern Sie die Datei `uebung.de-it.de` in einem Arbeitsverzeichnis Ihrer Wahl. (Im Unterschied zu einem echten OPUS-Download entfällt hier das Herunterladen und Entpacken – die Datei liegt bereits fertig vor.)
 
-**3. Kurz reinschauen**
+**2. Kurz reinschauen**
 
-⚠️ Nicht im grafischen Editor öffnen
+Auch bei kleineren Dateien ist es eine gute Angewohnheit, sich vor der Weiterverarbeitung die ersten Zeilen anzusehen – bei einer echten, grossen Korpusdatei ist das sogar Pflicht, da sich diese nicht mehr sinnvoll im grafischen Editor öffnen lässt.
 
-Mac: `cd pfad/zum/ordner` dann `head Tatoeba.de-en.de`
-Windows: `cd pfad\zum\ordner` dann `Get-Content Tatoeba.de-en.de -TotalCount 10`
+Mac: `cd pfad/zum/ordner` dann `head uebung.de-it.de`
+Windows: `cd pfad\zum\ordner` dann `Get-Content uebung.de-it.de -TotalCount 10`
 
 Eine Zeile entspricht einem Satz.
 
 ---
 
-## Schritte 4–7: Zählen und Dubletten aufspüren
+## Schritte 3–6: Zählen und Dubletten aufspüren
 
-**4. Wie viele Sätze enthält die Datei?**
+**3. Wie viele Sätze enthält die Datei?**
 
-Mac: `wc -l Tatoeba.de-en.de`
-Windows: `(Get-Content Tatoeba.de-en.de | Measure-Object -Line).Lines`
+Mac: `wc -l uebung.de-it.de`
+Windows: `(Get-Content uebung.de-it.de | Measure-Object -Line).Lines`
 
-**5. Gibt es Dubletten – also Sätze, die mehrfach vorkommen?**
+**4. Gibt es Dubletten – also Sätze, die mehrfach vorkommen?**
 
-Mac: `sort Tatoeba.de-en.de | uniq -d`
-Windows: `Get-Content Tatoeba.de-en.de | Group-Object | Where-Object Count -gt 1 | Select-Object -ExpandProperty Name`
+Mac: `sort uebung.de-it.de | uniq -d`
+Windows: `Get-Content uebung.de-it.de | Group-Object | Where-Object Count -gt 1 | Select-Object -ExpandProperty Name`
 
-Das zeigt alle Zeilen an, die mindestens doppelt vorhanden sind. *(Unter Mac muss dafür erst sortiert werden, weil `uniq` nur direkt aufeinanderfolgende Duplikate erkennt – PowerShells `Group-Object` braucht das nicht, weil es alle gleichen Zeilen über die ganze Datei hinweg gruppiert, unabhängig von der Reihenfolge.)*
+Das zeigt alle Zeilen an, die mindestens doppelt vorhanden sind. *(Unter Mac muss dafür erst sortiert werden, weil `uniq` nur direkt aufeinanderfolgende Duplikate erkennt – PowerShells `Group-Object` braucht das nicht, weil es alle gleichen Zeilen über die ganze Datei hinweg gruppiert, unabhängig von der Reihenfolge. Bei einer sehr grossen Datei ist das allerdings genau der Grund, warum `Group-Object` spürbar länger braucht als `sort | uniq`.)*
 
-**6. Wie viele Dubletten sind es genau?**
+**5. Wie viele Dubletten sind es genau?**
 
-Mac: `sort Tatoeba.de-en.de | uniq -d | wc -l`
-Windows: `(Get-Content Tatoeba.de-en.de | Group-Object | Where-Object Count -gt 1).Count`
+Mac: `sort uebung.de-it.de | uniq -d | wc -l`
+Windows: `(Get-Content uebung.de-it.de | Group-Object | Where-Object Count -gt 1).Count`
 
-**7. Bereinigte, sortierte Version erstellen**
+**6. Bereinigte, sortierte Version erstellen**
 
-Mac: `sort -u Tatoeba.de-en.de > Tatoeba_bereinigt.de`
-Windows: `Get-Content Tatoeba.de-en.de | Sort-Object -Unique | Set-Content Tatoeba_bereinigt.de`
+Mac: `sort -u uebung.de-it.de > uebung_bereinigt.de`
+Windows: `Get-Content uebung.de-it.de | Sort-Object -Unique | Set-Content uebung_bereinigt.de`
 
 `-u` bei `sort` sortiert und entfernt Dubletten in einem Schritt; `Sort-Object -Unique` macht unter PowerShell dasselbe.
 
 ---
 
-## Schritt 8: Kontrolle
+## Schritt 7: Kontrolle
 
-**8. Vergleichen Sie die Zeilenzahl vorher/nachher**
+**7. Vergleichen Sie die Zeilenzahl vorher/nachher**
 
-Mac: `wc -l Tatoeba_bereinigt.de`
-Windows: `(Get-Content Tatoeba_bereinigt.de | Measure-Object -Line).Lines`
+Mac: `wc -l uebung_bereinigt.de`
+Windows: `(Get-Content uebung_bereinigt.de | Measure-Object -Line).Lines`
 
-Stimmt die Differenz mit der Dubletten-Anzahl aus Schritt 6 überein?
+Stimmt die Differenz mit der Dubletten-Anzahl aus Schritt 5 überein?
 
 ---
 
 ## Diskussion (Plenum)
 
-- Warum enthält gerade das Moses-Format Dubletten, das TMX-Format aber nicht? *(Tipp: unterschiedliche Filterlogik bei der Erstellung.)*
-- **Wichtiger Hinweis für die Praxis:** Wir haben hier nur die deutsche Seite bereinigt. Bei einem echten zweisprachigen Korpus dürfte man das **nie isoliert auf einer Sprachseite** tun – dadurch geht die Zeile-für-Zeile-Ausrichtung zur englischen Datei verloren! In der Praxis müsste man Dubletten anhand von **Satzpaaren** (nicht einzelnen Zeilen) entfernen. Das ist ein guter Vorgeschmack auf die Herausforderungen im Abschlussprojekt.
+- Warum enthält gerade das Moses-Format oft Dubletten, ein TMX-Format der gleichen Quelle aber meist nicht? *(Tipp: unterschiedliche Filterlogik bei der Erstellung.)*
+- **Wichtiger Hinweis für die Praxis:** Wir haben hier nur die deutsche Seite bereinigt. Bei einem echten zweisprachigen Korpus dürfte man das **nie isoliert auf einer Sprachseite** tun – dadurch geht die Zeile-für-Zeile-Ausrichtung zur zweiten Sprache verloren! (Zum Test: `uebung.de-it.it` liegt parallel dazu und enthält an denselben Zeilenpositionen die Dubletten.) In der Praxis müsste man Dubletten anhand von **Satzpaaren** (nicht einzelnen Zeilen) entfernen. Das ist ein guter Vorgeschmack auf die Herausforderungen im Abschlussprojekt – dort arbeiten Sie dann auch wieder mit einem echten, selbst zusammengestellten Korpus.
 
 ---
 
@@ -92,6 +89,5 @@ Stimmt die Differenz mit der Dubletten-Anzahl aus Schritt 6 überein?
 
 Diese Übung braucht keinen Text-Suchbefehl wie `grep` – hier geht es ums Zählen und Bereinigen (`wc`, `sort`, `uniq`). Falls Sie in der Diskussion einen bestimmten Begriff im Korpus suchen wollen, funktioniert das wie in 2.4:
 
-Mac: `grep "Begriff" Tatoeba.de-en.de`
-Windows (mit ripgrep): `rg "Begriff" Tatoeba.de-en.de`
-
+Mac: `grep "Begriff" uebung.de-it.de`
+Windows (mit ripgrep): `rg "Begriff" uebung.de-it.de`
