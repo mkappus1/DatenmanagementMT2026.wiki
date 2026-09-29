@@ -27,11 +27,12 @@ Skript und Textdatei müssen im selben Ordner liegen. Legen Sie dafür einen eig
 
 ## Schritt 2: Textdatei anlegen
 
-Erstellen Sie in VS Code im Ordner `lektion3` eine neue Datei `segmente.txt` und fügen Sie den Übungstext aus [3.4](3.4-Ausprobieren-in-regex101) ein. So können Sie die Ergebnisse des Skripts direkt mit regex101 vergleichen.
+Erstellen Sie in VS Code im Ordner `lektion3` eine neue Datei `segmente.txt` und fügen Sie den Übungstext aus [3.4](https://github.com/mkappus1/DatenmanagementMT2026/wiki/3%E2%80%904-Ausprobieren-in-regex101#%C3%BCbung) ein. So können Sie die Ergebnisse des Skripts direkt mit regex101 vergleichen.
+
 
 ## Schritt 3: Skript anlegen
 
-Erstellen Sie im selben Ordner mit einem Texteditor die Datei `regex_suche.py` und fügen Sie folgenden Code ein:
+Erstellen Sie im selben Ordner mit einem Texteditor (im Windows Explorer oder Finder) die Datei `regex_suche.py` und fügen Sie folgenden Code ein:
 
 ```python
 # regex_suche.py
