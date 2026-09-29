@@ -6,10 +6,15 @@ Bevor wir Python anfassen, testen wir Muster interaktiv – ganz ohne Terminal u
 
 1. Öffnen Sie [regex101.com](https://regex101.com).
 2. Wählen Sie links unter **Flavor** die Option **Python**.
+
+<img width="540" height="692" alt="grafik" src="https://github.com/user-attachments/assets/97a2f04d-8819-41f0-89ed-deb0db74d09c" />
+
+
 3. Fügen Sie einen Beispieltext in das Feld **Test String** ein.
 4. Tippen Sie im Feld **Regular Expression** ein Muster ein. Treffer werden sofort farbig markiert.
 
-*Platzhalter: Screenshot regex101.com mit nummerierten Bereichen (Flavor, Regular Expression, Test String, Explanation)*
+<img width="1260" height="512" alt="grafik" src="https://github.com/user-attachments/assets/75748d00-bdf5-4658-bad9-b9a6f8ff37c9" />
+
 
 > **Warum Python als Flavor?** Reguläre Ausdrücke gibt es in verschiedenen «Dialekten», die sich in Details unterscheiden. Im Standardmodus von regex101 erkennt `\w` zum Beispiel keine Umlaute – das Muster würde «ä» oder «ü» nicht als Buchstaben behandeln. Mit dem Flavor Python sehen Sie genau die Treffer, die Sie später auch im Skript in [3.5](3.5-Anwendung-in-Python) erhalten.
 
