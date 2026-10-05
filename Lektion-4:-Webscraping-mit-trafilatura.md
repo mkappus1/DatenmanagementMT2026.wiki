@@ -34,8 +34,8 @@ Nach dieser Lektion können Sie:
 
 ## Voraussetzungen
 
-- Python ist installiert (siehe [Python installieren](Python-installieren)).
-- Sie wissen, wie Sie ein Python-Skript bearbeiten und starten (siehe [Mit dem Python-Skript arbeiten](https://github.com/mkappus1/DatenmanagementMT2026/wiki/3%E2%80%905%E2%80%901-Mit-dem-Python%E2%80%90Skript-arbeiten).
+- Python ist installiert (siehe [Python installieren](Anhang‐3A‐Python‐installieren)).
+- Sie wissen, wie Sie ein Python-Skript bearbeiten und starten (siehe [Mit dem Python-Skript arbeiten](https://github.com/mkappus1/DatenmanagementMT2026/wiki/3%E2%80%905%E2%80%901-Mit-dem-Python%E2%80%90Skript-arbeiten)).
 - Sie kennen die Befehle aus Lektion 1 und 2 (`cd`, `ls`, `cat`) und das Skript `regex_suche.py` aus Lektion 3. Beides brauchen Sie in der Übung wieder.
 
 ---
