@@ -12,11 +12,11 @@ Das automatisierte Herunterladen solcher Inhalte nennt man **Webscraping**.
 
 Nach dieser Lektion können Sie:
 
-- erklären, was Webscraping ist und wozu man es im Datenmanagement für die MT braucht,
-- beschreiben, warum man für Webscraping spezielle Werkzeuge wie *trafilatura* braucht,
-- die Datei `robots.txt` einer Website finden und grob interpretieren,
-- einschätzen, was Sie mit heruntergeladenen Texten tun dürfen und was nicht,
-- mit dem Skript `texte_herunterladen.py` den Text von Webseiten herunterladen,
+- erklären, was Webscraping ist und wozu man es im Datenmanagement für die MT braucht
+- beschreiben, warum man für Webscraping spezielle Werkzeuge wie *trafilatura* braucht
+- die Datei `robots.txt` einer Website finden und grob interpretieren
+- einschätzen, was Sie mit heruntergeladenen Texten tun dürfen und was nicht
+- mit dem Skript `texte_herunterladen.py` den Text von Webseiten herunterladen
 - zwei Sprachversionen einer Webseite vergleichen und beurteilen, ob sich daraus ein Translation Memory bauen liesse.
 
 ---
