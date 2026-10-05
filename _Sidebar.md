@@ -19,7 +19,7 @@
 - [3.6 Übung muster erkennen](3‐6-Uebung-Muster-erkennen)
 - [Anhang 3A: Python installieren](Anhang‐3A‐Python‐installieren)
 
-**[Lektion 4: Webscraping mit trafilatura](Lektion-4:-Webscraping-mit-trafilatura)**
+**[Lektion 4: Webscraping mit trafilatura](Lektion-4-‐-Webscraping-mit-trafilatura)**
 - 4.1 [4.1 Was ist Webscraping](4.1-Was-ist-Webscraping) 
 - 4.2 [Regeln und Fairness robots.txt und Sitemaps](4.2-Regeln-und-Fairness-robots.txt-und-Sitemaps) 
 - 4.3 [trafilatura installieren und das Skript verwenden](4.3-trafilatura-installieren-und-das-Skript-verwenden) 
