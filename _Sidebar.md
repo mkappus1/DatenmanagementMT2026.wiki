@@ -1,6 +1,6 @@
 # Datenmanagement für die MT
 
-**[Lektion 1: Kommandozeile & Dateisystem](Lektion1-Kommandozeile-und-Dateisystem)**
+**[Lektion 1: Kommandozeile & Dateisystem](Lektion-1-%E2%80%90-Kommandozeile-und-Dateisystem)**
 
 **Lektion 2: Kommandozeile und TMX**
 - [2.1 Einführung TMX](2-1-Einfuehrung-TMX)
