@@ -24,3 +24,7 @@
 - 4.2 [Regeln und Fairness robots.txt und Sitemaps](4.2-Regeln-und-Fairness-robots.txt-und-Sitemaps) 
 - 4.3 [trafilatura installieren und das Skript verwenden](4.3-trafilatura-installieren-und-das-Skript-verwenden) 
 - 4.4 [Übung Mein zweisprachiges Mini Korpus](4.4-Übung-Mein-zweisprachiges-Mini-Korpus) 
+
+---
+[Anleitung: Doubletten im Korpus entfernen mit Windows PowerShell](Anleitung:-Doubletten-im-Korpus-entfernen‐Windows-PowerShell)
+[Anleitung: Termkandidaten aus dem Korpus extrahieren mit Windows PowerShell](Anleitung:-Termkandidaten-aus-dem-Korpus-extrahieren‐Windows-PowerShell)
